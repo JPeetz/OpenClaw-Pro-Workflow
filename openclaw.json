@@ -1,0 +1,48 @@
+{
+  "$schema": "https://openclaw.ai/schemas/openclaw.json",
+  "skills": {
+    "entries": {
+      "pro-workflow": {
+        "enabled": true
+      },
+      "smart-commit": {
+        "enabled": true
+      },
+      "wrap-up": {
+        "enabled": true
+      },
+      "learn-rule": {
+        "enabled": true
+      },
+      "parallel-worktrees": {
+        "enabled": true
+      },
+      "replay-learnings": {
+        "enabled": true
+      },
+      "session-handoff": {
+        "enabled": true
+      },
+      "insights": {
+        "enabled": true
+      },
+      "deslop": {
+        "enabled": true
+      },
+      "context-optimizer": {
+        "enabled": true
+      },
+      "orchestrate": {
+        "enabled": true
+      }
+    },
+    "load": {
+      "watch": true,
+      "watchDebounceMs": 250,
+      "extraDirs": []
+    }
+  },
+  "workspace": {
+    "directory": "./workspace"
+  }
+}
